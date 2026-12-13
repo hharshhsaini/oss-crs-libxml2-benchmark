@@ -1,0 +1,4 @@
+<grammar xmlns="http://relaxng.org/ns/structure/1.0">
+  <include href="title.rng"/>
+  <start><element name="book"><ref name="title"/></element></start>
+</grammar>
